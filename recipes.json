@@ -1,0 +1,1694 @@
+[
+  {
+    "id": 1,
+    "name": "Domates Soslu Makarna",
+    "ingredients": [
+      "makarna",
+      "domates",
+      "sarımsak",
+      "soğan",
+      "zeytinyağı",
+      "tuz",
+      "karabiber"
+    ],
+    "instructions": "Soğan ve sarımsağı zeytinyağında kavurun. Doğranmış domatesi ekleyip 15 dakika pişirin. Haşlanmış makarna ile karıştırın.",
+    "prep_time_minutes": 25,
+    "servings": 4,
+    "ingredient_amounts": [
+      {
+        "name": "makarna",
+        "amount_g": 320
+      },
+      {
+        "name": "domates",
+        "amount_g": 400
+      },
+      {
+        "name": "sarımsak",
+        "amount_g": 10
+      },
+      {
+        "name": "soğan",
+        "amount_g": 100
+      },
+      {
+        "name": "zeytinyağı",
+        "amount_g": 30
+      },
+      {
+        "name": "tuz",
+        "amount_g": 5
+      },
+      {
+        "name": "karabiber",
+        "amount_g": 2
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Menemen",
+    "ingredients": [
+      "yumurta",
+      "domates",
+      "biber",
+      "soğan",
+      "tereyağı",
+      "tuz"
+    ],
+    "instructions": "Soğan ve biberi tereyağında kavurun. Domatesi ekleyin, yumuşayınca yumurtaları kırıp karıştırın.",
+    "prep_time_minutes": 15,
+    "servings": 2,
+    "ingredient_amounts": [
+      {
+        "name": "yumurta",
+        "amount_g": 120
+      },
+      {
+        "name": "domates",
+        "amount_g": 200
+      },
+      {
+        "name": "biber",
+        "amount_g": 100
+      },
+      {
+        "name": "soğan",
+        "amount_g": 50
+      },
+      {
+        "name": "tereyağı",
+        "amount_g": 20
+      },
+      {
+        "name": "tuz",
+        "amount_g": 3
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Mercimek Çorbası",
+    "ingredients": [
+      "kırmızı mercimek",
+      "soğan",
+      "havuç",
+      "patates",
+      "tereyağı",
+      "un",
+      "tuz"
+    ],
+    "instructions": "Sebzeleri haşlayıp blenderdan geçirin. Tereyağında un kavurup çorbaya ekleyin.",
+    "prep_time_minutes": 40,
+    "servings": 4,
+    "ingredient_amounts": [
+      {
+        "name": "kırmızı mercimek",
+        "amount_g": 200
+      },
+      {
+        "name": "soğan",
+        "amount_g": 100
+      },
+      {
+        "name": "havuç",
+        "amount_g": 100
+      },
+      {
+        "name": "patates",
+        "amount_g": 150
+      },
+      {
+        "name": "tereyağı",
+        "amount_g": 30
+      },
+      {
+        "name": "un",
+        "amount_g": 20
+      },
+      {
+        "name": "tuz",
+        "amount_g": 5
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Tavuklu Sebze Sote",
+    "ingredients": [
+      "tavuk göğsü",
+      "biber",
+      "soğan",
+      "havuç",
+      "soya sosu",
+      "sarımsak"
+    ],
+    "instructions": "Tavuğu küp doğrayıp kavurun. Sebzeleri ekleyip soya sosuyla birlikte pişirin.",
+    "prep_time_minutes": 20,
+    "servings": 3,
+    "ingredient_amounts": [
+      {
+        "name": "tavuk göğsü",
+        "amount_g": 300
+      },
+      {
+        "name": "biber",
+        "amount_g": 150
+      },
+      {
+        "name": "soğan",
+        "amount_g": 100
+      },
+      {
+        "name": "havuç",
+        "amount_g": 100
+      },
+      {
+        "name": "soya sosu",
+        "amount_g": 30
+      },
+      {
+        "name": "sarımsak",
+        "amount_g": 10
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Karnıyarık",
+    "ingredients": [
+      "patlıcan",
+      "kıyma",
+      "soğan",
+      "domates",
+      "sarımsak",
+      "biber",
+      "tuz"
+    ],
+    "instructions": "Patlıcanları kızartın, içini oyun. Kıymalı harçla doldurup fırınlayın.",
+    "prep_time_minutes": 50,
+    "servings": 4,
+    "ingredient_amounts": [
+      {
+        "name": "patlıcan",
+        "amount_g": 600
+      },
+      {
+        "name": "kıyma",
+        "amount_g": 300
+      },
+      {
+        "name": "soğan",
+        "amount_g": 100
+      },
+      {
+        "name": "domates",
+        "amount_g": 150
+      },
+      {
+        "name": "sarımsak",
+        "amount_g": 10
+      },
+      {
+        "name": "biber",
+        "amount_g": 50
+      },
+      {
+        "name": "tuz",
+        "amount_g": 5
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Yoğurtlu Kabak",
+    "ingredients": [
+      "kabak",
+      "yoğurt",
+      "sarımsak",
+      "zeytinyağı",
+      "tuz"
+    ],
+    "instructions": "Kabakları haşlayıp ezin. Yoğurt, sarımsak ve zeytinyağı ile karıştırın.",
+    "prep_time_minutes": 20,
+    "servings": 4,
+    "ingredient_amounts": [
+      {
+        "name": "kabak",
+        "amount_g": 500
+      },
+      {
+        "name": "yoğurt",
+        "amount_g": 200
+      },
+      {
+        "name": "sarımsak",
+        "amount_g": 8
+      },
+      {
+        "name": "zeytinyağı",
+        "amount_g": 15
+      },
+      {
+        "name": "tuz",
+        "amount_g": 3
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Mantar Sote",
+    "ingredients": [
+      "mantar",
+      "soğan",
+      "tereyağı",
+      "sarımsak",
+      "tuz",
+      "karabiber"
+    ],
+    "instructions": "Soğanı kavurun, mantarları ekleyip suyunu çekene kadar pişirin.",
+    "prep_time_minutes": 15,
+    "servings": 3,
+    "ingredient_amounts": [
+      {
+        "name": "mantar",
+        "amount_g": 400
+      },
+      {
+        "name": "soğan",
+        "amount_g": 80
+      },
+      {
+        "name": "tereyağı",
+        "amount_g": 25
+      },
+      {
+        "name": "sarımsak",
+        "amount_g": 8
+      },
+      {
+        "name": "tuz",
+        "amount_g": 3
+      },
+      {
+        "name": "karabiber",
+        "amount_g": 1
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Nohut Yemeği",
+    "ingredients": [
+      "nohut",
+      "soğan",
+      "domates",
+      "salça",
+      "sarımsak",
+      "tuz"
+    ],
+    "instructions": "Soğanı kavurup salça ve domatesi ekleyin. Haşlanmış nohutla birlikte pişirin.",
+    "prep_time_minutes": 35,
+    "servings": 4,
+    "ingredient_amounts": [
+      {
+        "name": "nohut",
+        "amount_g": 250
+      },
+      {
+        "name": "soğan",
+        "amount_g": 100
+      },
+      {
+        "name": "domates",
+        "amount_g": 150
+      },
+      {
+        "name": "salça",
+        "amount_g": 30
+      },
+      {
+        "name": "sarımsak",
+        "amount_g": 8
+      },
+      {
+        "name": "tuz",
+        "amount_g": 5
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Ispanak Yemeği",
+    "ingredients": [
+      "ıspanak",
+      "soğan",
+      "pirinç",
+      "domates",
+      "zeytinyağı",
+      "tuz"
+    ],
+    "instructions": "Soğanı kavurup ıspanağı ekleyin. Pirinç ve domatesle birlikte pişirin.",
+    "prep_time_minutes": 30,
+    "servings": 4,
+    "ingredient_amounts": [
+      {
+        "name": "ıspanak",
+        "amount_g": 500
+      },
+      {
+        "name": "soğan",
+        "amount_g": 80
+      },
+      {
+        "name": "pirinç",
+        "amount_g": 60
+      },
+      {
+        "name": "domates",
+        "amount_g": 100
+      },
+      {
+        "name": "zeytinyağı",
+        "amount_g": 30
+      },
+      {
+        "name": "tuz",
+        "amount_g": 5
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Peynirli Omlet",
+    "ingredients": [
+      "yumurta",
+      "beyaz peynir",
+      "tereyağı",
+      "tuz",
+      "karabiber"
+    ],
+    "instructions": "Yumurtaları çırpıp tereyağında pişirin. Peyniri ekleyip katlayın.",
+    "prep_time_minutes": 10,
+    "servings": 1,
+    "ingredient_amounts": [
+      {
+        "name": "yumurta",
+        "amount_g": 120
+      },
+      {
+        "name": "beyaz peynir",
+        "amount_g": 40
+      },
+      {
+        "name": "tereyağı",
+        "amount_g": 10
+      },
+      {
+        "name": "tuz",
+        "amount_g": 2
+      },
+      {
+        "name": "karabiber",
+        "amount_g": 1
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Kuru Fasulye",
+    "ingredients": [
+      "kuru fasulye",
+      "soğan",
+      "salça",
+      "sarımsak",
+      "zeytinyağı",
+      "tuz"
+    ],
+    "instructions": "Soğanı kavurup salçayı ekleyin. Haşlanmış kuru fasulyeyi ilave edip kısık ateşte pişirin.",
+    "prep_time_minutes": 60,
+    "servings": 4,
+    "ingredient_amounts": [
+      {
+        "name": "kuru fasulye",
+        "amount_g": 250
+      },
+      {
+        "name": "soğan",
+        "amount_g": 100
+      },
+      {
+        "name": "salça",
+        "amount_g": 40
+      },
+      {
+        "name": "sarımsak",
+        "amount_g": 8
+      },
+      {
+        "name": "zeytinyağı",
+        "amount_g": 30
+      },
+      {
+        "name": "tuz",
+        "amount_g": 5
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Kısır",
+    "ingredients": [
+      "ince bulgur",
+      "salça",
+      "domates",
+      "soğan",
+      "maydanoz",
+      "limon",
+      "zeytinyağı",
+      "tuz"
+    ],
+    "instructions": "Bulguru sıcak suyla haşlayın. Salça, doğranmış sebzeler, limon ve zeytinyağı ile karıştırın.",
+    "prep_time_minutes": 25,
+    "servings": 4,
+    "ingredient_amounts": [
+      {
+        "name": "ince bulgur",
+        "amount_g": 200
+      },
+      {
+        "name": "salça",
+        "amount_g": 40
+      },
+      {
+        "name": "domates",
+        "amount_g": 150
+      },
+      {
+        "name": "soğan",
+        "amount_g": 60
+      },
+      {
+        "name": "maydanoz",
+        "amount_g": 30
+      },
+      {
+        "name": "limon",
+        "amount_g": 30
+      },
+      {
+        "name": "zeytinyağı",
+        "amount_g": 40
+      },
+      {
+        "name": "tuz",
+        "amount_g": 5
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Izgara Köfte",
+    "ingredients": [
+      "kıyma",
+      "soğan",
+      "sarımsak",
+      "tuz",
+      "karabiber",
+      "kimyon"
+    ],
+    "instructions": "Kıymayı baharatlarla yoğurup şekil verin. Izgarada ya da tavada pişirin.",
+    "prep_time_minutes": 20,
+    "servings": 4,
+    "ingredient_amounts": [
+      {
+        "name": "kıyma",
+        "amount_g": 500
+      },
+      {
+        "name": "soğan",
+        "amount_g": 80
+      },
+      {
+        "name": "sarımsak",
+        "amount_g": 8
+      },
+      {
+        "name": "tuz",
+        "amount_g": 5
+      },
+      {
+        "name": "karabiber",
+        "amount_g": 2
+      },
+      {
+        "name": "kimyon",
+        "amount_g": 3
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Ezogelin Çorbası",
+    "ingredients": [
+      "kırmızı mercimek",
+      "pirinç",
+      "soğan",
+      "salça",
+      "nane",
+      "tuz"
+    ],
+    "instructions": "Mercimek ve pirinci soğanla birlikte haşlayın. Salça ve naneyle tatlandırıp blenderdan geçirin.",
+    "prep_time_minutes": 35,
+    "servings": 4,
+    "ingredient_amounts": [
+      {
+        "name": "kırmızı mercimek",
+        "amount_g": 180
+      },
+      {
+        "name": "pirinç",
+        "amount_g": 40
+      },
+      {
+        "name": "soğan",
+        "amount_g": 80
+      },
+      {
+        "name": "salça",
+        "amount_g": 30
+      },
+      {
+        "name": "nane",
+        "amount_g": 3
+      },
+      {
+        "name": "tuz",
+        "amount_g": 5
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Türlü",
+    "ingredients": [
+      "patlıcan",
+      "kabak",
+      "patates",
+      "biber",
+      "domates",
+      "soğan",
+      "sarımsak",
+      "zeytinyağı"
+    ],
+    "instructions": "Sebzeleri iri doğrayıp zeytinyağında kavurun. Domates ekleyip kısık ateşte pişirin.",
+    "prep_time_minutes": 45,
+    "servings": 4,
+    "ingredient_amounts": [
+      {
+        "name": "patlıcan",
+        "amount_g": 300
+      },
+      {
+        "name": "kabak",
+        "amount_g": 300
+      },
+      {
+        "name": "patates",
+        "amount_g": 200
+      },
+      {
+        "name": "biber",
+        "amount_g": 150
+      },
+      {
+        "name": "domates",
+        "amount_g": 200
+      },
+      {
+        "name": "soğan",
+        "amount_g": 100
+      },
+      {
+        "name": "sarımsak",
+        "amount_g": 8
+      },
+      {
+        "name": "zeytinyağı",
+        "amount_g": 40
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Yaprak Sarma",
+    "ingredients": [
+      "asma yaprağı",
+      "pirinç",
+      "soğan",
+      "domates",
+      "maydanoz",
+      "zeytinyağı",
+      "tuz"
+    ],
+    "instructions": "Pirinç harcını yapraklara sarın. Tencerede zeytinyağıyla kısık ateşte pişirin.",
+    "prep_time_minutes": 60,
+    "servings": 4,
+    "ingredient_amounts": [
+      {
+        "name": "asma yaprağı",
+        "amount_g": 200
+      },
+      {
+        "name": "pirinç",
+        "amount_g": 200
+      },
+      {
+        "name": "soğan",
+        "amount_g": 100
+      },
+      {
+        "name": "domates",
+        "amount_g": 100
+      },
+      {
+        "name": "maydanoz",
+        "amount_g": 20
+      },
+      {
+        "name": "zeytinyağı",
+        "amount_g": 60
+      },
+      {
+        "name": "tuz",
+        "amount_g": 5
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Çoban Salata",
+    "ingredients": [
+      "domates",
+      "salatalık",
+      "soğan",
+      "biber",
+      "zeytinyağı",
+      "limon",
+      "tuz"
+    ],
+    "instructions": "Tüm sebzeleri küçük küpler halinde doğrayın. Zeytinyağı ve limonla karıştırın.",
+    "prep_time_minutes": 10,
+    "servings": 4,
+    "ingredient_amounts": [
+      {
+        "name": "domates",
+        "amount_g": 300
+      },
+      {
+        "name": "salatalık",
+        "amount_g": 250
+      },
+      {
+        "name": "soğan",
+        "amount_g": 50
+      },
+      {
+        "name": "biber",
+        "amount_g": 100
+      },
+      {
+        "name": "zeytinyağı",
+        "amount_g": 30
+      },
+      {
+        "name": "limon",
+        "amount_g": 15
+      },
+      {
+        "name": "tuz",
+        "amount_g": 3
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Fırın Sütlaç",
+    "ingredients": [
+      "süt",
+      "pirinç",
+      "şeker",
+      "un",
+      "yumurta"
+    ],
+    "instructions": "Pirinci sütle haşlayın, şeker ve unu ekleyin. Kaselere paylaştırıp fırında üstü kızarana kadar pişirin.",
+    "prep_time_minutes": 50,
+    "servings": 6,
+    "ingredient_amounts": [
+      {
+        "name": "süt",
+        "amount_g": 1000
+      },
+      {
+        "name": "pirinç",
+        "amount_g": 80
+      },
+      {
+        "name": "şeker",
+        "amount_g": 150
+      },
+      {
+        "name": "un",
+        "amount_g": 30
+      },
+      {
+        "name": "yumurta",
+        "amount_g": 60
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Patates Püresi",
+    "ingredients": [
+      "patates",
+      "süt",
+      "tereyağı",
+      "tuz"
+    ],
+    "instructions": "Patatesleri haşlayıp ezin. Süt ve tereyağı ekleyip pürüzsüz kıvama gelene kadar karıştırın.",
+    "prep_time_minutes": 25,
+    "servings": 4,
+    "ingredient_amounts": [
+      {
+        "name": "patates",
+        "amount_g": 600
+      },
+      {
+        "name": "süt",
+        "amount_g": 150
+      },
+      {
+        "name": "tereyağı",
+        "amount_g": 40
+      },
+      {
+        "name": "tuz",
+        "amount_g": 5
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Mantar Risotto",
+    "ingredients": [
+      "pirinç",
+      "mantar",
+      "soğan",
+      "tereyağı",
+      "parmesan peyniri",
+      "tuz"
+    ],
+    "instructions": "Soğanı tereyağında kavurup pirinci ekleyin. Sıcak su/su-suyu azar azar ilave ederek karıştırın, sonunda mantar ve parmesanı ekleyin.",
+    "prep_time_minutes": 35,
+    "servings": 4,
+    "ingredient_amounts": [
+      {
+        "name": "pirinç",
+        "amount_g": 320
+      },
+      {
+        "name": "mantar",
+        "amount_g": 300
+      },
+      {
+        "name": "soğan",
+        "amount_g": 80
+      },
+      {
+        "name": "tereyağı",
+        "amount_g": 40
+      },
+      {
+        "name": "parmesan peyniri",
+        "amount_g": 60
+      },
+      {
+        "name": "tuz",
+        "amount_g": 5
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Kremalı Mantar Çorbası",
+    "ingredients": [
+      "mantar",
+      "soğan",
+      "krema",
+      "tereyağı",
+      "un",
+      "tuz"
+    ],
+    "instructions": "Soğan ve mantarı tereyağında kavurun. Un ekleyip kısa süre kavurduktan sonra su ve kremayla pişirin.",
+    "prep_time_minutes": 30,
+    "servings": 4,
+    "ingredient_amounts": [
+      {
+        "name": "mantar",
+        "amount_g": 300
+      },
+      {
+        "name": "soğan",
+        "amount_g": 80
+      },
+      {
+        "name": "krema",
+        "amount_g": 200
+      },
+      {
+        "name": "tereyağı",
+        "amount_g": 30
+      },
+      {
+        "name": "un",
+        "amount_g": 20
+      },
+      {
+        "name": "tuz",
+        "amount_g": 5
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "name": "İspanyol Usulü Patates Omleti (Tortilla)",
+    "ingredients": [
+      "patates",
+      "yumurta",
+      "soğan",
+      "zeytinyağı",
+      "tuz"
+    ],
+    "instructions": "İnce doğranmış patates ve soğanı zeytinyağında yumuşatın. Çırpılmış yumurtayla karıştırıp iki tarafını da pişirin.",
+    "prep_time_minutes": 30,
+    "servings": 4,
+    "ingredient_amounts": [
+      {
+        "name": "patates",
+        "amount_g": 500
+      },
+      {
+        "name": "yumurta",
+        "amount_g": 300
+      },
+      {
+        "name": "soğan",
+        "amount_g": 100
+      },
+      {
+        "name": "zeytinyağı",
+        "amount_g": 100
+      },
+      {
+        "name": "tuz",
+        "amount_g": 5
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Yunan Usulü Salata",
+    "ingredients": [
+      "domates",
+      "salatalık",
+      "kırmızı soğan",
+      "zeytin",
+      "beyaz peynir",
+      "zeytinyağı"
+    ],
+    "instructions": "Sebzeleri iri doğrayıp zeytin ve peynirle karıştırın. Üzerine zeytinyağı gezdirin.",
+    "prep_time_minutes": 15,
+    "servings": 4,
+    "ingredient_amounts": [
+      {
+        "name": "domates",
+        "amount_g": 300
+      },
+      {
+        "name": "salatalık",
+        "amount_g": 250
+      },
+      {
+        "name": "kırmızı soğan",
+        "amount_g": 60
+      },
+      {
+        "name": "zeytin",
+        "amount_g": 80
+      },
+      {
+        "name": "beyaz peynir",
+        "amount_g": 150
+      },
+      {
+        "name": "zeytinyağı",
+        "amount_g": 40
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Margherita Pizza",
+    "ingredients": [
+      "pizza hamuru",
+      "domates sosu",
+      "mozarella peyniri",
+      "fesleğen",
+      "zeytinyağı"
+    ],
+    "instructions": "Hamura domates sosu sürün, mozarellayı serpin. Fırında pişirip üzerine taze fesleğen ekleyin.",
+    "prep_time_minutes": 30,
+    "servings": 2,
+    "ingredient_amounts": [
+      {
+        "name": "pizza hamuru",
+        "amount_g": 400
+      },
+      {
+        "name": "domates sosu",
+        "amount_g": 150
+      },
+      {
+        "name": "mozarella peyniri",
+        "amount_g": 200
+      },
+      {
+        "name": "fesleğen",
+        "amount_g": 10
+      },
+      {
+        "name": "zeytinyağı",
+        "amount_g": 15
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Caprese Salata",
+    "ingredients": [
+      "domates",
+      "mozarella peyniri",
+      "fesleğen",
+      "zeytinyağı",
+      "tuz"
+    ],
+    "instructions": "Domates ve mozarellayı dilimleyip nöbetleşe dizin. Fesleğen, zeytinyağı ve tuzla tatlandırın.",
+    "prep_time_minutes": 10,
+    "servings": 2,
+    "ingredient_amounts": [
+      {
+        "name": "domates",
+        "amount_g": 300
+      },
+      {
+        "name": "mozarella peyniri",
+        "amount_g": 200
+      },
+      {
+        "name": "fesleğen",
+        "amount_g": 15
+      },
+      {
+        "name": "zeytinyağı",
+        "amount_g": 30
+      },
+      {
+        "name": "tuz",
+        "amount_g": 3
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Fransız Usulü Soğan Çorbası",
+    "ingredients": [
+      "soğan",
+      "tereyağı",
+      "un",
+      "ekmek",
+      "kaşar peyniri",
+      "tuz"
+    ],
+    "instructions": "Soğanları tereyağında karamelize olana kadar kavurun. Su ekleyip pişirin, üzerine ekmek ve peynir ile fırınlayın.",
+    "prep_time_minutes": 45,
+    "servings": 4,
+    "ingredient_amounts": [
+      {
+        "name": "soğan",
+        "amount_g": 500
+      },
+      {
+        "name": "tereyağı",
+        "amount_g": 50
+      },
+      {
+        "name": "un",
+        "amount_g": 20
+      },
+      {
+        "name": "ekmek",
+        "amount_g": 120
+      },
+      {
+        "name": "kaşar peyniri",
+        "amount_g": 100
+      },
+      {
+        "name": "tuz",
+        "amount_g": 5
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Ratatouille (Fransız Sebze Yahnisi)",
+    "ingredients": [
+      "patlıcan",
+      "kabak",
+      "biber",
+      "domates",
+      "soğan",
+      "sarımsak",
+      "zeytinyağı",
+      "tuz"
+    ],
+    "instructions": "Sebzeleri ince dilimleyip zeytinyağıyla katman katman dizin. Fırında yumuşayana kadar pişirin.",
+    "prep_time_minutes": 55,
+    "servings": 4,
+    "ingredient_amounts": [
+      {
+        "name": "patlıcan",
+        "amount_g": 300
+      },
+      {
+        "name": "kabak",
+        "amount_g": 300
+      },
+      {
+        "name": "biber",
+        "amount_g": 200
+      },
+      {
+        "name": "domates",
+        "amount_g": 300
+      },
+      {
+        "name": "soğan",
+        "amount_g": 100
+      },
+      {
+        "name": "sarımsak",
+        "amount_g": 10
+      },
+      {
+        "name": "zeytinyağı",
+        "amount_g": 50
+      },
+      {
+        "name": "tuz",
+        "amount_g": 5
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Sucuklu Yumurta",
+    "ingredients": [
+      "sucuk",
+      "yumurta",
+      "tereyağı"
+    ],
+    "instructions": "Sucuğu tavada kavurun, üzerine yumurtaları kırıp pişirin.",
+    "prep_time_minutes": 10,
+    "servings": 2,
+    "ingredient_amounts": [
+      {
+        "name": "sucuk",
+        "amount_g": 100
+      },
+      {
+        "name": "yumurta",
+        "amount_g": 120
+      },
+      {
+        "name": "tereyağı",
+        "amount_g": 10
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Fransız Tostu",
+    "ingredients": [
+      "ekmek",
+      "yumurta",
+      "süt",
+      "şeker",
+      "tarçın"
+    ],
+    "instructions": "Yumurta, süt ve şekeri çırpın. Ekmek dilimlerini bu karışıma batırıp tereyağlı tavada kızartın, üzerine tarçın serpin.",
+    "prep_time_minutes": 15,
+    "servings": 2,
+    "ingredient_amounts": [
+      {
+        "name": "ekmek",
+        "amount_g": 150
+      },
+      {
+        "name": "yumurta",
+        "amount_g": 100
+      },
+      {
+        "name": "süt",
+        "amount_g": 100
+      },
+      {
+        "name": "şeker",
+        "amount_g": 20
+      },
+      {
+        "name": "tarçın",
+        "amount_g": 2
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Balkabağı Çorbası",
+    "ingredients": [
+      "balkabağı",
+      "soğan",
+      "tereyağı",
+      "krema",
+      "tuz"
+    ],
+    "instructions": "Balkabağı ve soğanı tereyağında kavurun, su ekleyip yumuşayana kadar pişirin. Blenderdan geçirip kremayla karıştırın.",
+    "prep_time_minutes": 40,
+    "servings": 4,
+    "ingredient_amounts": [
+      {
+        "name": "balkabağı",
+        "amount_g": 600
+      },
+      {
+        "name": "soğan",
+        "amount_g": 100
+      },
+      {
+        "name": "tereyağı",
+        "amount_g": 30
+      },
+      {
+        "name": "krema",
+        "amount_g": 100
+      },
+      {
+        "name": "tuz",
+        "amount_g": 5
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Yayla Çorbası",
+    "ingredients": [
+      "yoğurt",
+      "pirinç",
+      "un",
+      "nane",
+      "tereyağı",
+      "tuz"
+    ],
+    "instructions": "Pirinci haşlayın. Yoğurt ve unu çırpıp yavaşça çorbaya ekleyin. Tereyağında nane kavurup üzerine gezdirin.",
+    "prep_time_minutes": 30,
+    "servings": 4,
+    "ingredient_amounts": [
+      {
+        "name": "yoğurt",
+        "amount_g": 400
+      },
+      {
+        "name": "pirinç",
+        "amount_g": 60
+      },
+      {
+        "name": "un",
+        "amount_g": 20
+      },
+      {
+        "name": "nane",
+        "amount_g": 3
+      },
+      {
+        "name": "tereyağı",
+        "amount_g": 20
+      },
+      {
+        "name": "tuz",
+        "amount_g": 5
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Izgara Somon",
+    "ingredients": [
+      "somon fileto",
+      "limon",
+      "zeytinyağı",
+      "tuz",
+      "karabiber"
+    ],
+    "instructions": "Somon fileyi zeytinyağı, limon, tuz ve karabiberle marine edin. Izgarada ya da fırında pişirin.",
+    "prep_time_minutes": 20,
+    "servings": 2,
+    "ingredient_amounts": [
+      {
+        "name": "somon fileto",
+        "amount_g": 300
+      },
+      {
+        "name": "limon",
+        "amount_g": 30
+      },
+      {
+        "name": "zeytinyağı",
+        "amount_g": 20
+      },
+      {
+        "name": "tuz",
+        "amount_g": 3
+      },
+      {
+        "name": "karabiber",
+        "amount_g": 1
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Karides Güveç",
+    "ingredients": [
+      "karides",
+      "domates",
+      "biber",
+      "soğan",
+      "sarımsak",
+      "kaşar peyniri"
+    ],
+    "instructions": "Soğan ve sarımsağı kavurun, domates ve biberi ekleyin. Karidesleri ilave edip üzerine kaşar peyniri serperek fırınlayın.",
+    "prep_time_minutes": 30,
+    "servings": 3,
+    "ingredient_amounts": [
+      {
+        "name": "karides",
+        "amount_g": 350
+      },
+      {
+        "name": "domates",
+        "amount_g": 250
+      },
+      {
+        "name": "biber",
+        "amount_g": 100
+      },
+      {
+        "name": "soğan",
+        "amount_g": 80
+      },
+      {
+        "name": "sarımsak",
+        "amount_g": 8
+      },
+      {
+        "name": "kaşar peyniri",
+        "amount_g": 80
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Hünkar Beğendi",
+    "ingredients": [
+      "kuşbaşı et",
+      "domates",
+      "soğan",
+      "patlıcan",
+      "süt",
+      "un",
+      "kaşar peyniri"
+    ],
+    "instructions": "Kuşbaşı eti soğan ve domatesle güveç şeklinde pişirin. Patlıcanları közleyip süt, un ve kaşar peyniriyle püre haline getirin, etin yanında servis edin.",
+    "prep_time_minutes": 70,
+    "servings": 4,
+    "ingredient_amounts": [
+      {
+        "name": "kuşbaşı et",
+        "amount_g": 400
+      },
+      {
+        "name": "domates",
+        "amount_g": 150
+      },
+      {
+        "name": "soğan",
+        "amount_g": 100
+      },
+      {
+        "name": "patlıcan",
+        "amount_g": 400
+      },
+      {
+        "name": "süt",
+        "amount_g": 200
+      },
+      {
+        "name": "un",
+        "amount_g": 30
+      },
+      {
+        "name": "kaşar peyniri",
+        "amount_g": 60
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Adana Kebap",
+    "ingredients": [
+      "kıyma",
+      "biber",
+      "sarımsak",
+      "tuz",
+      "kırmızı pul biber"
+    ],
+    "instructions": "Kıymayı ince kıyılmış biber, sarımsak ve pul biberle yoğurun. Şişe geçirip ızgarada pişirin.",
+    "prep_time_minutes": 25,
+    "servings": 4,
+    "ingredient_amounts": [
+      {
+        "name": "kıyma",
+        "amount_g": 500
+      },
+      {
+        "name": "biber",
+        "amount_g": 100
+      },
+      {
+        "name": "sarımsak",
+        "amount_g": 8
+      },
+      {
+        "name": "tuz",
+        "amount_g": 5
+      },
+      {
+        "name": "kırmızı pul biber",
+        "amount_g": 5
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Fırında Tavuk But",
+    "ingredients": [
+      "tavuk but",
+      "patates",
+      "zeytinyağı",
+      "kekik",
+      "tuz"
+    ],
+    "instructions": "Tavuk butlarını zeytinyağı, kekik ve tuzla ovun. Patateslerle birlikte fırında altın rengi olana kadar pişirin.",
+    "prep_time_minutes": 50,
+    "servings": 4,
+    "ingredient_amounts": [
+      {
+        "name": "tavuk but",
+        "amount_g": 600
+      },
+      {
+        "name": "patates",
+        "amount_g": 500
+      },
+      {
+        "name": "zeytinyağı",
+        "amount_g": 40
+      },
+      {
+        "name": "kekik",
+        "amount_g": 3
+      },
+      {
+        "name": "tuz",
+        "amount_g": 5
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Macar Güveci (Goulash)",
+    "ingredients": [
+      "kuşbaşı et",
+      "soğan",
+      "kırmızı pul biber",
+      "domates",
+      "patates",
+      "tuz"
+    ],
+    "instructions": "Kuşbaşı eti soğanla kavurun, pul biber ekleyin. Domates ve patatesle birlikte kısık ateşte uzun süre pişirin.",
+    "prep_time_minutes": 90,
+    "servings": 4,
+    "ingredient_amounts": [
+      {
+        "name": "kuşbaşı et",
+        "amount_g": 500
+      },
+      {
+        "name": "soğan",
+        "amount_g": 150
+      },
+      {
+        "name": "kırmızı pul biber",
+        "amount_g": 10
+      },
+      {
+        "name": "domates",
+        "amount_g": 200
+      },
+      {
+        "name": "patates",
+        "amount_g": 300
+      },
+      {
+        "name": "tuz",
+        "amount_g": 5
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Musakka",
+    "ingredients": [
+      "patlıcan",
+      "kıyma",
+      "domates",
+      "soğan",
+      "süt",
+      "un",
+      "kaşar peyniri"
+    ],
+    "instructions": "Patlıcanları hafifçe kızartın. Kıymalı domates sosuyla katman katman dizin, üzerine süt-un-peynirle yapılan beşamel sos dökerek fırınlayın.",
+    "prep_time_minutes": 60,
+    "servings": 4,
+    "ingredient_amounts": [
+      {
+        "name": "patlıcan",
+        "amount_g": 500
+      },
+      {
+        "name": "kıyma",
+        "amount_g": 400
+      },
+      {
+        "name": "domates",
+        "amount_g": 200
+      },
+      {
+        "name": "soğan",
+        "amount_g": 100
+      },
+      {
+        "name": "süt",
+        "amount_g": 200
+      },
+      {
+        "name": "un",
+        "amount_g": 20
+      },
+      {
+        "name": "kaşar peyniri",
+        "amount_g": 80
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Rus Salatası",
+    "ingredients": [
+      "patates",
+      "havuç",
+      "bezelye",
+      "turşu",
+      "mayonez",
+      "yumurta"
+    ],
+    "instructions": "Patates, havuç ve yumurtayı haşlayıp küp doğrayın. Bezelye ve turşuyla birlikte mayonezle karıştırın.",
+    "prep_time_minutes": 30,
+    "servings": 4,
+    "ingredient_amounts": [
+      {
+        "name": "patates",
+        "amount_g": 300
+      },
+      {
+        "name": "havuç",
+        "amount_g": 150
+      },
+      {
+        "name": "bezelye",
+        "amount_g": 100
+      },
+      {
+        "name": "turşu",
+        "amount_g": 100
+      },
+      {
+        "name": "mayonez",
+        "amount_g": 150
+      },
+      {
+        "name": "yumurta",
+        "amount_g": 120
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Krem Karamel",
+    "ingredients": [
+      "süt",
+      "yumurta",
+      "şeker"
+    ],
+    "instructions": "Şekeri eritip kalıplara dökün. Süt ve yumurtayı çırpıp üzerine ekleyin, fırında benmari usulü pişirin.",
+    "prep_time_minutes": 50,
+    "servings": 4,
+    "ingredient_amounts": [
+      {
+        "name": "süt",
+        "amount_g": 500
+      },
+      {
+        "name": "yumurta",
+        "amount_g": 180
+      },
+      {
+        "name": "şeker",
+        "amount_g": 150
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Elmalı Turta",
+    "ingredients": [
+      "elma",
+      "un",
+      "tereyağı",
+      "şeker",
+      "tarçın",
+      "yumurta"
+    ],
+    "instructions": "Un, tereyağı ve şekerle hamur yoğurun. Tarçınlı elma dilimleriyle doldurup fırında pişirin.",
+    "prep_time_minutes": 60,
+    "servings": 6,
+    "ingredient_amounts": [
+      {
+        "name": "elma",
+        "amount_g": 600
+      },
+      {
+        "name": "un",
+        "amount_g": 250
+      },
+      {
+        "name": "tereyağı",
+        "amount_g": 150
+      },
+      {
+        "name": "şeker",
+        "amount_g": 120
+      },
+      {
+        "name": "tarçın",
+        "amount_g": 3
+      },
+      {
+        "name": "yumurta",
+        "amount_g": 60
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Tiramisu",
+    "ingredients": [
+      "kahve",
+      "kakao",
+      "yumurta",
+      "şeker",
+      "mascarpone peyniri",
+      "kedidili bisküvi"
+    ],
+    "instructions": "Kedidili bisküvileri kahveye batırıp kaseye dizin. Yumurta, şeker ve mascarpone karışımını üzerine yayıp kakao serpin, buzdolabında dinlendirin.",
+    "prep_time_minutes": 30,
+    "servings": 6,
+    "ingredient_amounts": [
+      {
+        "name": "kahve",
+        "amount_g": 200
+      },
+      {
+        "name": "kakao",
+        "amount_g": 15
+      },
+      {
+        "name": "yumurta",
+        "amount_g": 180
+      },
+      {
+        "name": "şeker",
+        "amount_g": 100
+      },
+      {
+        "name": "mascarpone peyniri",
+        "amount_g": 400
+      },
+      {
+        "name": "kedidili bisküvi",
+        "amount_g": 200
+      }
+    ]
+  }
+]

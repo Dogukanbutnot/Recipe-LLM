@@ -1,0 +1,17 @@
+services:
+  recipe-api:
+    build: .
+    container_name: recipe-nutrition-api
+    ports:
+      - "8000:8000"
+    environment:
+      - PYTHONUNBUFFERED=1   # Log satırları anında görünsün (buffer'da bekletme)
+    volumes:
+      # HuggingFace model dosyaları burada kalıcı hale gelir.
+      # Bu olmasaydı, "docker compose down" + "up" yaptığında model
+      # (~470MB) her seferinde yeniden inerdi.
+      - hf-cache:/app/.cache/huggingface
+    restart: unless-stopped
+
+volumes:
+  hf-cache:
