@@ -22,7 +22,7 @@ logger = logging.getLogger("semantic_matcher")
 logging.basicConfig(level=logging.INFO)
 
 MODEL_NAME = "paraphrase-multilingual-MiniLM-L12-v2"
-SIMILARITY_THRESHOLD = 0.55  # Bu eşiğin üstü "eşleşti" sayılır
+SIMILARITY_THRESHOLD = 0.55  
 
 
 class SemanticMatcher:
@@ -46,9 +46,7 @@ class SemanticMatcher:
             self.is_available = True
             logger.info("Semantik model başarıyla yüklendi.")
         except Exception as e:
-            # Kasıtlı olarak geniş except: network hatası, disk hatası,
-            # bozuk model dosyası, eksik kütüphane - hiçbiri servisi
-            # çökertmemeli. Sadece fallback moduna geçilir.
+            
             self.is_available = False
             logger.warning(
                 f"Semantik model yüklenemedi ({type(e).__name__}: {str(e)[:150]}). "
@@ -94,7 +92,7 @@ class SemanticMatcher:
         for c in candidates:
             score = self.similarity(query, c)
             if score is None:
-                return None  # Herhangi bir embedding hatasında güvenli çık
+                return None  
             if score > best_score:
                 best_score = score
                 best_candidate = c
@@ -102,7 +100,6 @@ class SemanticMatcher:
         return (best_candidate, best_score)
 
 
-# Modülü tek instance olarak paylaş (model tekrar tekrar yüklenmesin)
 _matcher_instance: Optional[SemanticMatcher] = None
 
 
