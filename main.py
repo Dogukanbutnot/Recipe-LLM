@@ -25,17 +25,17 @@ app = FastAPI(
     version="0.3.0",
 )
 
-# Model uygulama başlarken bir kez yüklenir (her istekte değil)
+
 matcher = get_matcher()
 
-# --- Veri yükleme ---
+
 RECIPES_PATH = Path(__file__).parent / "recipes.json"
 
 with open(RECIPES_PATH, "r", encoding="utf-8") as f:
     RECIPES = json.load(f)
 
 
-# --- Şemalar ---
+
 class IngredientRequest(BaseModel):
     ingredients: List[str] = Field(
         ..., description="Kullanıcının elindeki malzemeler", min_length=1
@@ -68,7 +68,7 @@ class RecipeSuggestionResponse(BaseModel):
     suggestions: List[RecipeMatch]
 
 
-# --- Eşleştirme mantığı ---
+
 def normalize(text: str) -> str:
     """Türkçe karakter ve büyük/küçük harf normalizasyonu (basit)."""
     replacements = {
@@ -123,7 +123,6 @@ def find_matching_recipes(user_ingredients: List[str], top_k: int) -> List[Recip
             else:
                 missing.append(recipe_ing)
 
-        # Skor: tarifin ne kadarının elde olduğu (kapsama oranı)
         score = len(matched) / len(recipe_set) if recipe_set else 0.0
 
         nutrition_data = compute_recipe_nutrition(recipe)
@@ -146,7 +145,6 @@ def find_matching_recipes(user_ingredients: List[str], top_k: int) -> List[Recip
     return scored[:top_k]
 
 
-# --- Endpoint'ler ---
 @app.get("/")
 def root():
     return {"status": "ok", "message": "Yemek Tarifi Öneri Sistemi çalışıyor"}
