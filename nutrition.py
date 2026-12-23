@@ -57,7 +57,7 @@ def compute_recipe_nutrition(recipe: dict) -> Optional[dict]:
         nutrition = get_ingredient_nutrition(name)
         if nutrition is None:
             missing_data.append(name)
-            continue  # Bu malzemeyi atla, sistemi çökertme
+            continue  
 
         factor = grams / 100.0
         total["kcal"] += nutrition["kcal"] * factor
@@ -72,5 +72,5 @@ def compute_recipe_nutrition(recipe: dict) -> Optional[dict]:
         "servings": servings,
         "total": total_rounded,
         "per_serving": per_serving,
-        "missing_data": missing_data,  # boşsa hesap %100 güvenilir demektir
+        "missing_data": missing_data,  
     }
